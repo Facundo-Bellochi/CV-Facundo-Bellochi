@@ -7,6 +7,15 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 
+# Exclusion del entorno virtual
+venv/
+.venv/
+env/
+ENV/
+bin/
+include/
+lib/
+
 # Additional Ruby/bundler ignore for when you run: bundle install
 /vendor
 
